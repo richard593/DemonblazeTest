@@ -1,0 +1,10 @@
+Conclusiones y Hallazgos
+
+Se probó con éxito los 4 escenarios
+
+El primer caso de crear un nuevo usuario en signup, en donde se demuestra que el servidor responde con un código HTTP 200, confirmando que el registro fue exitoso.
+El segundo caso en la creación de un usuario existente el código envía un usuario que ya fue registrado previamente, pero el sistema impide que haya duplicidad mandando el mensaje de que el usuario ya existe.
+Para el tercer caso el usuario y la contraseña deben ser correctos donde el recibimos respuesta de que la sesión fue válida y finalmente para el caso 4 el usuario y la contraseña están incorrectos en donde como respuesta tenemos que el acceso fue denegado de forma segura.
+
+Conclusiones
+Se validó el ciclo de vida completo de la gestión de usuarios de la tienda, ingreso restricción por usuario existente, autenticación y bloqueo. Cuenta con reportes listos para auditoría con el framework que Karate generó automáticamente sirve como evidencia irrefutable frente a líderes de QA o evaluadores técnicos de que los servicios operan bajo las reglas del negocio.

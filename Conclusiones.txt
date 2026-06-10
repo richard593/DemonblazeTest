@@ -1,0 +1,6 @@
+Hallazgos:
+Al añadir un producto la página nos mostraba un aviso de producto añadido, por lo cual era necesario aceptar ese aviso o la prueba fallaba, fue necesario automatizar  para que continue el proceso, La página web exige volver a la pantalla principal  para seguir comprando. El código se configuró para que, tras añadir el primer celular, recargue la tienda, busque el segundo y complete la orden limpiamente.
+
+El script quedó tan flexible que puedes cambiar los modelos de los teléfonos directamente desde el archivo de texto sin necesidad de abrir ni modificar los archivos de código en Java. Al usar Cucumber, los pasos de la prueba están escritos en español simple (Dado, Cuando, Entonces). Esto permite que cualquier persona del equipo entienda qué hace la prueba.
+
+La prueba corrió de manera perfecta. El navegador se abrió, ejecutó toda la compra en segundos y el reporte final arrojó "SUCCESS" con cero errores. Serenity BDD generó un reporte interactivo en la carpeta del proyecto, este reporte incluye gráficos e imágenes paso a paso de lo que el robot hizo en la pantalla, sirviendo como un respaldo visual impecable para entregar a los evaluadores.
